@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fontini - Kenyan Kitchen Spain</title>
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;1,400&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- NAVIGATION BAR -->
+  <header class="navbar">
+    <a href="#" class="brand">
+      <div class="logo-circle">Fontini</div>
+      <div class="brand-text">
+        <h1>Fontini</h1>
+        <span>KENYAN KITCHEN · SPAIN</span>
+      </div>
+    </a>
+
+    <button class="mobile-menu-btn" id="mobile-menu-btn" aria-label="Toggle navigation">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+
+    <ul class="nav-links" id="nav-links">
+      <li><a href="#menu">Menu</a></li>
+      <li><a href="#how-it-works">How it works</a></li>
+      <li><a href="#subscriptions">Subscriptions</a></li>
+      <li><a href="#coverage">Coverage</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+
+    <div class="nav-actions">
+      <button class="btn-cart" id="cart-btn">
+        🛒 Cart
+        <span class="cart-badge" id="cart-count">0</span>
+      </button>
+      <a href="#menu" class="btn-order-top">Order this week</a>
+    </div>
+  </header>
+
+  <!-- HERO SECTION -->
+  <section id="hero" class="hero">
+    <div class="hero-content">
+      <span class="tagline-top">KENYAN KITCHEN · SPAIN</span>
+      
+      <h1 class="hero-title">
+        A taste of Kenya, <br>
+        <em>delivered weekly.</em>
+      </h1>
+
+      <p class="hero-description">
+        Slow cooked pilau, smoky nyama choma, fragrant kuku paka prepared by hand, vacuum sealed at peak freshness, and brought to your door across Spain.
+      </p>
+
+      <div class="hero-buttons">
+        <a href="#menu" class="btn-primary">See this week's menu &rarr;</a>
+        <a href="#how-it-works" class="btn-secondary">How it works</a>
+      </div>
+
+      <div class="hero-metrics">
+        <div class="metric-item">
+          <span class="metric-label">📅 ORDER BY</span>
+          <span class="metric-value">Thursday</span>
+        </div>
+        <div class="metric-item">
+          <span class="metric-label">🚚 DELIVERED</span>
+          <span class="metric-value">Saturday or Sunday</span>
+        </div>
+        <div class="metric-item">
+          <span class="metric-label">📍 CITIES</span>
+          <span class="metric-value">8+</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TICKER BAR -->
+  <div class="ticker-bar">
+    <div class="ticker-item">
+      <span>🍃 Fresh & vacuum-sealed</span>
+    </div>
+    <div class="ticker-item">
+      <span>📦 Free delivery from €50</span>
+    </div>
+    <div class="ticker-item">
+      <span>⭐ Loved across Spain</span>
+    </div>
+  </div>
+
+  <!-- THIS WEEK'S MENU -->
+  <section id="menu" class="section menu-section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-subtitle">AUTHENTIC FLAVORS</span>
+        <h2 class="section-title">This Week's Menu</h2>
+        <p class="section-desc">Orders close Thursday midnight for weekend delivery across Spain.</p>
+      </div>
+
+      <div class="menu-grid">
+        <!-- Dish 1 -->
+        <article class="menu-card">
+          <div class="card-image">
+            <img src="/images/setup.jpeg" alt="Swahili Beef Pilau">
+            <span class="badge">Popular</span>
+          </div>
+          <div class="card-content">
+            <div class="card-header">
+              <h3>Swahili Beef Pilau</h3>
+              <span class="price">€14.50</span>
+            </div>
+            <p>Fragrant spiced rice cooked with tender beef chunks, cardamom, cumin, and whole cloves.</p>
+            <button class="btn-add-cart" data-id="1" data-name="Swahili Beef Pilau" data-price="14.50">Add to Order</button>
+          </div>
+        </article>
+
+        <!-- Dish 2 -->
+        <article class="menu-card">
+          <div class="card-image">
+            <img src="/images/food variety.jpeg" alt="Kuku Paka">
+          </div>
+          <div class="card-content">
+            <div class="card-header">
+              <h3>Coconut Kuku Paka</h3>
+              <span class="price">€15.00</span>
+            </div>
+            <p>Chargrilled chicken simmered in a rich, coconut curry sauce infused with ginger and lime.</p>
+            <button class="btn-add-cart" data-id="2" data-name="Coconut Kuku Paka" data-price="15.00">Add to Order</button>
+          </div>
+        </article>
+
+        <!-- Dish 3 -->
+        <article class="menu-card">
+          <div class="card-image">
+            <img src="/images/foodvariety2.jpeg" alt="Nyama Choma">
+          </div>
+          <div class="card-content">
+            <div class="card-header">
+              <h3>Smoky Nyama Choma</h3>
+              <span class="price">€16.50</span>
+            </div>
+            <p>Slow-roasted goat meat, lightly salted and grilled over charcoal. Served with fresh Kachumbari.</p>
+            <button class="btn-add-cart" data-id="3" data-name="Smoky Nyama Choma" data-price="16.50">Add to Order</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- HOW IT WORKS -->
+  <section id="how-it-works" class="section how-section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-subtitle">SIMPLE PROCESS</span>
+        <h2 class="section-title">How It Works</h2>
+      </div>
+
+      <div class="steps-grid">
+        <div class="step-card">
+          <span class="step-number">01</span>
+          <h3>Choose Your Meals</h3>
+          <p>Select from our rotating weekly menu of traditional Kenyan dishes by Thursday night.</p>
+        </div>
+
+        <div class="step-card">
+          <span class="step-number">02</span>
+          <h3>Cooked Fresh & Sealed</h3>
+          <p>Our chefs cook every order by hand using authentic spices, then vacuum-seal for maximum freshness.</p>
+        </div>
+
+        <div class="step-card">
+          <span class="step-number">03</span>
+          <h3>Delivered Weekend</h3>
+          <p>Chilled express delivery arrives right at your door across Spain on Saturday or Sunday.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SUBSCRIPTIONS -->
+  <section id="subscriptions" class="section sub-section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-subtitle">SAVINGS & CONVENIENCE</span>
+        <h2 class="section-title">Weekly Subscriptions</h2>
+        <p class="section-desc">Never miss a taste of home. Pause or cancel anytime.</p>
+      </div>
+
+      <div class="pricing-grid">
+        <div class="pricing-card">
+          <h3>Solo Box</h3>
+          <div class="price-val">€38 <span>/ week</span></div>
+          <p>3 meals of your choice</p>
+          <ul class="plan-features">
+            <li>✓ Free chilled delivery</li>
+            <li>✓ Vacuum sealed freshness</li>
+            <li>✓ Flexible pause options</li>
+          </ul>
+          <button class="btn-plan">Subscribe Now</button>
+        </div>
+
+        <div class="pricing-card featured">
+          <span class="popular-badge">Most Popular</span>
+          <h3>Family Box</h3>
+          <div class="price-val">€68 <span>/ week</span></div>
+          <p>6 meals of your choice</p>
+          <ul class="plan-features">
+            <li>✓ Priority chilled delivery</li>
+            <li>✓ Vacuum sealed freshness</li>
+            <li>✓ 10% discount on extras</li>
+            <li>✓ Flexible pause options</li>
+          </ul>
+          <button class="btn-plan primary">Subscribe Now</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- COVERAGE -->
+  <section id="coverage" class="section coverage-section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-subtitle">DELIVERY ZONE</span>
+        <h2 class="section-title">We Deliver Across Spain</h2>
+      </div>
+
+      <div class="cities-tags">
+        <span class="city-tag">Madrid</span>
+        <span class="city-tag">Barcelona</span>
+        <span class="city-tag">Valencia</span>
+        <span class="city-tag">Sevilla</span>
+        <span class="city-tag">Málaga</span>
+        <span class="city-tag">Bilbao</span>
+        <span class="city-tag">Zaragoza</span>
+        <span class="city-tag">Alicante</span>
+        <span class="city-tag">+ More</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" class="section about-section">
+    <div class="container about-grid">
+      <div class="about-image">
+        <img src="/images/samosa.jpeg" alt="Fontini Kitchen Story">
+      </div>
+      <div class="about-text">
+        <span class="section-subtitle">OUR STORY</span>
+        <h2>Bringing Kenyan Comfort Food to Spain</h2>
+        <p>Fontini was born out of a deep longing for home-cooked Kenyan meals. We prepare every dish with authentic herbs, local spices, and traditional slow-cooking techniques, ensuring every bite brings nostalgia and warmth.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT / FOOTER -->
+  <footer id="contact" class="footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <div class="logo-circle">Fontini</div>
+        <h3>Fontini Kitchen</h3>
+        <p>Authentic Kenyan cuisine delivered weekly across Spain.</p>
+      </div>
+
+      <div class="footer-links">
+        <h4>Navigation</h4>
+        <ul>
+          <li><a href="#menu">Menu</a></li>
+          <li><a href="#how-it-works">How It Works</a></li>
+          <li><a href="#subscriptions">Subscriptions</a></li>
+          <li><a href="#coverage">Coverage</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-contact">
+        <h4>Contact Us</h4>
+        <p>Email: hello@fontini.es</p>
+        <p>WhatsApp: +34 600 000 000</p>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>&copy; 2026 Fontini Kitchen Spain. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
